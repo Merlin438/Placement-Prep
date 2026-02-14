@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-background text-white antialiased;
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
+
+.neon-text-primary {
+  text-shadow: 0 0 10px #8b5cf6;
+}
+
+.neon-text-secondary {
+  text-shadow: 0 0 10px #ec4899;
+}
